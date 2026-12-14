@@ -1,7 +1,7 @@
 <!-- 🌸 Pink Animated Header -->
 <h1 align="center">Hi 👋, I'm Rwan</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer+💻;AI+Enthusiast+🤖;ECPC+Finalist+🧠&center=true&width=520&height=45&color=FF69B4">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer+💻;AI+Engineer+🤖;ECPC+Finalist+🧠&center=true&width=520&height=45&color=FF69B4">
 </p>
 
 <p align="center">
